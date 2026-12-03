@@ -7,6 +7,8 @@ Proyek contoh sederhana untuk mempelajari konsep **StatelessWidget** pada Flutte
 Aplikasi ini menampilkan satu halaman yang berisi teks di tengah layar, yaitu:
 
 > **Hello Gilang! - Stateless Widget**
+<img width="250" height="323" alt="Screenshot 2026-12-03 145602" src="https://github.com/user-attachments/assets/bd93881e-bc4d-4666-9d83-3996f4627592" />
+
 
 Seluruh tampilan dibangun menggunakan widget statis (tanpa state), sehingga isi layar tidak berubah selama aplikasi berjalan. Tujuannya adalah memahami bagaimana `StatelessWidget` bekerja: widget yang hanya bergantung pada data yang diberikan saat dibuat (`constructor`) dan tidak memiliki state yang bisa berubah.
 
